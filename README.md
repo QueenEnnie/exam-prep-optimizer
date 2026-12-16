@@ -19,5 +19,8 @@
 ## Документация
 
 - [Анализ задачи](docs/01_analysis.md)
+- [Математическая постановка](docs/02_formulation.md)
+- [Общая схема решения](docs/03_solution_scheme.md)
+- [Алгоритмы и блок-схемы по ГОСТ](docs/04_algorithm.md)
 
 
