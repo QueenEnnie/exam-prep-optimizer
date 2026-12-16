@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="c4_context" id="c4_context">
+    <mxGraphModel page="1" pageWidth="1160" pageHeight="455">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" style="rounded=1;strokeColor=#526b83;fillColor=#f1f5f8;" value="">
+          <mxGeometry as="geometry" x="385" y="38" width="390" height="110" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=22;fontColor=#172d44;align=center;" value="Студент">
+          <mxGeometry as="geometry" x="531.5078125" y="49.5" width="96.984375" height="27" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=17;fontColor=#172d44;align=center;" value="[Пользователь]&#10;Планирует подготовку к экзаменам">
+          <mxGeometry as="geometry" x="434.0" y="95.5" width="292.0" height="44" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" style="rounded=1;strokeColor=#526b83;fillColor=#eaf2fe;" value="">
+          <mxGeometry as="geometry" x="385" y="292" width="390" height="120" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=22;fontColor=#172d44;align=center;" value="Планировщик подготовки">
+          <mxGeometry as="geometry" x="431.5" y="303.5" width="297.0" height="27" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=17;fontColor=#172d44;align=center;" value="[Программная система]&#10;Формирует план и сравнивает стратегии">
+          <mxGeometry as="geometry" x="412.5" y="354.5" width="335.0" height="44" />
+        </mxCell>
+        <mxCell id="8" parent="1" edge="1" style="strokeWidth=2;strokeColor=#526b83;endArrow=open;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="515" y="148" />
+            <mxPoint as="targetPoint" x="515" y="292" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=17;fontColor=#172d44;align=center;" value="Вводит данные и запускает расчёт&#10;[Веб-интерфейс]">
+          <mxGeometry as="geometry" x="115.5" y="200.0" width="285.0" height="44" />
+        </mxCell>
+        <mxCell id="10" parent="1" edge="1" style="strokeWidth=2;strokeColor=#526b83;endArrow=open;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="650" y="292" />
+            <mxPoint as="targetPoint" x="650" y="148" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="11" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=17;fontColor=#172d44;align=center;" value="Получает расписание и оценки&#10;[Веб-интерфейс]">
+          <mxGeometry as="geometry" x="752.5" y="200.0" width="261.0" height="44" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
