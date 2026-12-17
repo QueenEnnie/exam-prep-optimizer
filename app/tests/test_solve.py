@@ -74,6 +74,20 @@ class SolverTests(unittest.TestCase):
         self.assertIn('День 2', result['errors'][0]['message'])
         self.assertNotIn('plan', result)
 
+    def test_daily_time_inputs_are_capped_at_24_hours(self):
+        for changes, field in [({'hMax': 44}, 'hMax'), ({'hours': [25, 2]}, 'hours[0]')]:
+            with self.subTest(field=field):
+                result = solve(hand_example(**changes))
+                self.assertEqual(result['status'], 'error')
+                self.assertEqual(result['errors'][0]['field'], field)
+                self.assertIn('от 0 до 24', result['errors'][0]['message'])
+                self.assertNotIn('plan', result)
+
+        task = hand_example(hours=[24, 2], hMax=24)
+        result = solve(task)
+        self.assertEqual(result['status'], 'ok')
+        self.assert_feasible(task, result['plan'])
+
     def assert_feasible(self, task, plan):
         for row, subject in zip(plan, task['subjects']):
             self.assertEqual(len(row), len(task['hours']))

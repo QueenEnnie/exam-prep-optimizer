@@ -69,7 +69,7 @@ function renderHours(values = [...hours.querySelectorAll('input')].map(field => 
     hours.replaceChildren();
     for (let day = 0; day < count; day += 1) {
         const label = element('label', `День ${day + 1}, ч`, hours);
-        const field = input(label, 'hours', values[day] ?? 4, 'number', { min: 0, step: 1 });
+        const field = input(label, 'hours', values[day] ?? 4, 'number', { min: 0, max: 24, step: 1 });
         field.dataset.field = `hours[${day}]`;
     }
 }

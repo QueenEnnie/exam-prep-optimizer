@@ -3,15 +3,15 @@ from sys import float_info
 
 
 TOLERANCE = 1e-9
-MAX_SAFE_HOURS = 2 ** 53 - 1
+HOURS_PER_DAY = 24
 
 
 def is_number(value):
     return type(value) in (int, float) and abs(value) <= float_info.max and isfinite(value)
 
 
-def is_hour_count(value):
-    return is_number(value) and 0 <= value <= MAX_SAFE_HOURS and int(value) == value
+def is_integer_in_range(value, minimum, maximum):
+    return is_number(value) and minimum <= value <= maximum and int(value) == value
 
 
 def validate_scenarios(scenarios, field, add_error):
@@ -58,8 +58,8 @@ def validate_task(task):
         add_error('subjects', 'Укажите от 1 до 5 предметов.')
     if not isinstance(hours, list) or not 1 <= len(hours) <= 14:
         add_error('hours', 'Укажите доступное время для периода от 1 до 14 дней.')
-    if not is_hour_count(task.get('hMax')):
-        add_error('hMax', 'Лимит часов на предмет должен быть целым неотрицательным числом.')
+    if not is_integer_in_range(task.get('hMax'), 0, HOURS_PER_DAY):
+        add_error('hMax', f'Лимит часов на предмет должен быть целым числом от 0 до {HOURS_PER_DAY}.')
     if errors:
         return errors
 
@@ -74,7 +74,7 @@ def validate_task(task):
         ready = subject.get('readiness')
         if not isinstance(name, str) or not name.strip():
             add_error(f'{prefix}.name', 'Укажите название предмета.')
-        if not is_hour_count(exam) or not 1 <= exam <= last_exam_day:
+        if not is_integer_in_range(exam, 1, last_exam_day):
             add_error(
                 f'{prefix}.examDay',
                 f'День экзамена должен быть целым числом от 1 до {last_exam_day}.',
@@ -86,17 +86,12 @@ def validate_task(task):
             if not is_number(value) or value <= 0:
                 add_error(f'{prefix}.{field}', f'{title}: укажите положительное число.')
 
-    total_hours = 0
     for index, amount in enumerate(hours):
-        if not is_hour_count(amount):
+        if not is_integer_in_range(amount, 0, HOURS_PER_DAY):
             add_error(
                 f'hours[{index}]',
-                f'День {index + 1}: число часов должно быть целым и неотрицательным.',
+                f'День {index + 1}: число часов должно быть целым числом от 0 до {HOURS_PER_DAY}.',
             )
-        else:
-            total_hours += int(amount)
-    if total_hours > MAX_SAFE_HOURS:
-        add_error('hours', 'Суммарное число часов слишком велико для точного расчёта.')
 
     validate_scenarios(task.get('difficulty'), 'difficulty', add_error)
     validate_scenarios(task.get('wellbeing'), 'wellbeing', add_error)
