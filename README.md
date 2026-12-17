@@ -23,6 +23,7 @@
 - [Общая схема решения](docs/03_solution_scheme.md)
 - [Алгоритмы и блок-схемы по ГОСТ](docs/04_algorithm.md)
 - [Пример решения](docs/05_example.md)
+- [Заключение](docs/06_conclusion.md)
 - [Проектирование информационной системы](docs/design/design-document.md)
 - [Расчётный модуль и запуск тестов](app/README.md)
 
