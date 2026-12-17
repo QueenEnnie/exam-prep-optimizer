@@ -26,8 +26,8 @@
         <mxCell id="8" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=22;fontColor=#172d44;align=center;" value="Управление расчётом">
           <mxGeometry as="geometry" x="615.0078125" y="240.5" width="249.984375" height="27" />
         </mxCell>
-        <mxCell id="9" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=17;fontColor=#172d44;align=center;" value="[solve] Принимает Task и возвращает Result">
-          <mxGeometry as="geometry" x="561.5078125" y="287.5" width="356.984375" height="22" />
+        <mxCell id="9" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=17;fontColor=#172d44;align=center;" value="[Python] Принимает Task и возвращает Result">
+          <mxGeometry as="geometry" x="551.5078125" y="287.0" width="376.984375" height="22" />
         </mxCell>
         <mxCell id="10" parent="1" edge="1" style="strokeWidth=2;strokeColor=#526b83;endArrow=open;">
           <mxGeometry as="geometry" relative="1">
@@ -35,8 +35,8 @@
             <mxPoint as="targetPoint" x="740" y="229" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="11" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=17;fontColor=#172d44;align=center;" value="Данные и результат [вызов JS]">
-          <mxGeometry as="geometry" x="798.5078125" y="179.0" width="252.984375" height="22" />
+        <mxCell id="11" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=17;fontColor=#172d44;align=center;" value="Task и Result&#10;[сообщения Worker]">
+          <mxGeometry as="geometry" x="840.0" y="168.0" width="176.0" height="44" />
         </mxCell>
         <mxCell id="12" parent="1" vertex="1" style="rounded=1;strokeColor=#526b83;fillColor=#eaf2fe;" value="">
           <mxGeometry as="geometry" x="52" y="430" width="258" height="118" />

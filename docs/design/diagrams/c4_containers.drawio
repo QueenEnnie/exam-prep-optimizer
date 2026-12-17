@@ -26,8 +26,8 @@
         <mxCell id="8" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=22;fontColor=#172d44;align=center;" value="Веб-приложение">
           <mxGeometry as="geometry" x="545.5" y="188.5" width="197.0" height="27" />
         </mxCell>
-        <mxCell id="9" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=17;fontColor=#172d44;align=center;" value="[HTML, CSS, JavaScript]&#10;Проверяет ввод, рассчитывает план&#10;и отображает результат">
-          <mxGeometry as="geometry" x="494.5" y="236.5" width="299.0" height="66" />
+        <mxCell id="9" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=17;fontColor=#172d44;align=center;" value="[HTML, CSS, JavaScript + Python]&#10;Готовит данные и показывает результат&#10;Расчёт на Python через Pyodide">
+          <mxGeometry as="geometry" x="477.515625" y="237.0" width="332.96875" height="66" />
         </mxCell>
         <mxCell id="10" parent="1" vertex="1" style="rounded=1;strokeColor=#526b83;fillColor=#f1f5f8;" value="">
           <mxGeometry as="geometry" x="1035" y="190" width="255" height="110" />
@@ -62,8 +62,8 @@
             <mxPoint as="targetPoint" x="839" y="245" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="18" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=17;fontColor=#172d44;align=center;" value="HTML, CSS, JS&#10;[HTTPS]">
-          <mxGeometry as="geometry" x="901.0" y="192.0" width="118.0" height="44" />
+        <mxCell id="18" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=17;fontColor=#172d44;align=center;" value="Файлы сайта&#10;[HTTPS]">
+          <mxGeometry as="geometry" x="902.0" y="192.0" width="116.0" height="44" />
         </mxCell>
       </root>
     </mxGraphModel>

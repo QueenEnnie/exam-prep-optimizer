@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Планировщик подготовки к экзаменам</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./ui.js"></script>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <h1>Планировщик подготовки к экзаменам</h1>
+      <p>Укажи даты экзаменов и свободные часы. Планировщик распределит время между предметами.</p>
+    </header>
+
+    <section class="card" aria-labelledby="input-title">
+      <h2 id="input-title">Исходные данные</h2>
+      <form id="task-form" novalidate>
+        <fieldset id="controls">
+          <div class="form-actions">
+            <button type="button" class="secondary" id="fill-example">Заполнить пример</button>
+          </div>
+          <h3>Предметы</h3>
+          <div class="table-wrap">
+            <table class="subject-table">
+              <thead>
+                <tr>
+                  <th>Название</th>
+                  <th>День экзамена</th>
+                  <th>Готовность, %</th>
+                  <th>Скорость освоения</th>
+                  <th>Вес</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="subjects"></tbody>
+            </table>
+          </div>
+          <button type="button" class="secondary" id="add-subject">Добавить предмет</button>
+          <div class="section-gap">
+            <h3>Время на подготовку</h3>
+            <div class="settings">
+              <label>Число дней <input id="days" type="number" min="1" max="14" step="1" value="7"></label>
+              <label>
+                Лимит на предмет в день, ч
+                <input id="h-max" type="number" min="0" step="1" value="4">
+              </label>
+            </div>
+            <p class="hint">
+              День 1 — первый день подготовки. Если экзамен сразу после семи дней планирования, укажи день 8.
+            </p>
+            <div id="hours" class="days"></div>
+          </div>
+          <div class="settings section-gap">
+            <label>Критерий
+              <select id="criterion">
+                <option value="expected">Ожидаемый балл</option>
+                <option value="worst">Балл при трудных билетах</option>
+              </select>
+            </label>
+            <label>Режим
+              <select id="mode">
+                <option value="refined">Беллман с дробным уточнением</option>
+                <option value="bellman">Только Беллман</option>
+              </select>
+            </label>
+          </div>
+          <details class="section-gap">
+            <summary>Сценарии сложности и самочувствия</summary>
+            <p class="hint">
+              Сценарий — возможный вариант и его вероятность. Например, вероятность 0,25 означает 25%.
+              Сумма вероятностей в каждой группе должна равняться 1.
+            </p>
+            <div class="settings">
+              <div>
+                <h3>Сложность билетов</h3>
+                <p class="hint">Порог 0,8 означает, что для полного балла нужна готовность 80%.</p>
+                <div id="difficulty"></div>
+              </div>
+              <div>
+                <h3>Самочувствие</h3>
+                <p class="hint">Коэффициент 1 означает обычную эффективность. При 0,8 час даёт эффект 48 минут.</p>
+                <div id="wellbeing"></div>
+              </div>
+            </div>
+          </details>
+          <button type="submit" class="primary section-gap">Составить план</button>
+        </fieldset>
+      </form>
+      <p id="status" role="status" hidden></p>
+      <ul id="errors" role="alert" hidden></ul>
+    </section>
+
+    <section id="results" class="card" aria-labelledby="result-title" tabindex="-1" hidden>
+      <h2 id="result-title">Результаты расчёта</h2>
+      <div id="scores" class="scores"></div>
+      <h3>Расписание, часы</h3>
+      <div id="schedule" class="table-wrap"></div>
+      <h3>Сравнение стратегий</h3>
+      <div id="comparison" class="table-wrap"></div>
+      <p id="result-note" class="hint"></p>
+      <details>
+        <summary>Журнал расчёта</summary>
+        <pre id="log"></pre>
+      </details>
+      <button type="button" class="primary section-gap" id="download">Скачать результат</button>
+    </section>
+  </main>
+</body>
+</html>

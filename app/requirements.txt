@@ -1,0 +1,2 @@
+# The optimizer uses the Python standard library only.
+# The browser runs it with Pyodide 0.29.2, pinned in python-worker.js.
