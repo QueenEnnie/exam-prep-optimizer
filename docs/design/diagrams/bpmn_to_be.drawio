@@ -175,7 +175,7 @@
         <mxCell id="label8" value="Завершить" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1278" y="220" width="170" height="24" />
         </mxCell>
-        <mxCell id="label9" value="JSON / CSV" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;" vertex="1" parent="1">
+        <mxCell id="label9" value="JSON" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1453" y="205" width="170" height="24" />
         </mxCell>
       </root>
